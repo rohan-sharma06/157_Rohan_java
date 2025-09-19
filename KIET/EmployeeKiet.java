@@ -1,4 +1,4 @@
-package KIET;
+import java.util.*;
 
 public class EmployeeKiet {
     public String Emp_name;

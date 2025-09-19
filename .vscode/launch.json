@@ -1,0 +1,161 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "HashMapExample",
+            "request": "launch",
+            "mainClass": "HashMapExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "AbstractExample",
+            "request": "launch",
+            "mainClass": "AbstractExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "ArrayListExample",
+            "request": "launch",
+            "mainClass": "ArrayListExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "EmpStatic",
+            "request": "launch",
+            "mainClass": "EmpStatic",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "Emp_Encapsulation",
+            "request": "launch",
+            "mainClass": "Emp_Encapsulation",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeCopyConstructor",
+            "request": "launch",
+            "mainClass": "EmployeeCopyConstructor",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeKiet",
+            "request": "launch",
+            "mainClass": "EmployeeKiet",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "ExceptionExample",
+            "request": "launch",
+            "mainClass": "ExceptionExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "ExceptionThrow",
+            "request": "launch",
+            "mainClass": "ExceptionThrow",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "ExceptionThrows",
+            "request": "launch",
+            "mainClass": "ExceptionThrows",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "ExceptionUserDefined",
+            "request": "launch",
+            "mainClass": "ExceptionUserDefined",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "HRDepartment",
+            "request": "launch",
+            "mainClass": "HRDepartment",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "HashFun",
+            "request": "launch",
+            "mainClass": "HashFun",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "InterfaceExample",
+            "request": "launch",
+            "mainClass": "InterfaceExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "LinkedListExample",
+            "request": "launch",
+            "mainClass": "LinkedListExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "MultiLevelInheritance",
+            "request": "launch",
+            "mainClass": "MultiLevelInheritance",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "StackExample",
+            "request": "launch",
+            "mainClass": "StackExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "VectorExample",
+            "request": "launch",
+            "mainClass": "VectorExample",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "empFinal",
+            "request": "launch",
+            "mainClass": "empFinal",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "emplo",
+            "request": "launch",
+            "mainClass": "emplo",
+            "projectName": "Java_84b7143b"
+        },
+        {
+            "type": "java",
+            "name": "methodCode",
+            "request": "launch",
+            "mainClass": "methodCode",
+            "projectName": "Java_84b7143b"
+        }
+    ]
+}

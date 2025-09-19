@@ -1,34 +1,38 @@
-class Emp{
-
+class Emp {
     String name;
     int id;
     String org;
-    void EmpDetails(){
-        System.out.println(id+ " " +org+" " +name);
+
+    Emp(String name, int id, String org) {
+        this.name = name;
+        this.id = id;
+        this.org = org;
     }
 
+    void EmpDetails() {
+        System.out.println(id + " " + org + " " + name);
+    }
 }
 
-class Faculty extends Emp{
-
-    String  dept;
+class Faculty extends Emp {
+    String dept;
     String subj;
-    void facultyDetails(){
-        System.out.println(dept + " " +subj);
+
+    Faculty(String name, int id, String org, String dept, String subj) {
+        super(name, id, org); // parent constructor call
+        this.dept = dept;
+        this.subj = subj;
+    }
+
+    void facultyDetails() {
+        System.out.println(dept + " " + subj);
     }
 }
-
 
 public class inheritance_single {
-
-
     public static void main(String[] args) {
-        Faculty f = new Faculty();
-        f.name = "Yash";
-        f.id = 908;
-        f.org = "KIET";
-        f.dept = "AIML";
-        f.subj = "ML";
+        Faculty f = new Faculty("Yash", 908, "KIET", "AIML", "ML");
+
         f.EmpDetails();
         f.facultyDetails();
     }
